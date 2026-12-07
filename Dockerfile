@@ -1,5 +1,5 @@
 # Build stage
-FROM node:24-alpine AS builder
+FROM node:26-alpine AS builder
 
 # Set working directory
 WORKDIR /app
@@ -18,7 +18,7 @@ COPY tsconfig.json ./
 RUN pnpm build
 
 # Production stage
-FROM node:24-alpine AS release
+FROM node:26-alpine AS release
 
 # Set working directory
 WORKDIR /app
