@@ -1,5 +1,5 @@
 # Build stage
-FROM node:24-alpine AS builder
+FROM node:26-alpine AS builder
 
 # Set working directory
 WORKDIR /app
@@ -8,7 +8,7 @@ WORKDIR /app
 COPY package.json pnpm-lock.yaml ./
 
 # Install pnpm and dependencies
-RUN npm install -g corepack@latest && corepack enable && corepack prepare pnpm@12.4.2 --activate && pnpm install --ignore-scripts
+RUN npm install -g corepack@latest && corepack enable && corepack prepare pnpm@12.26.0 --activate && pnpm install --ignore-scripts
 
 # Copy source code
 COPY src ./src
@@ -18,7 +18,7 @@ COPY tsconfig.json ./
 RUN pnpm build
 
 # Production stage
-FROM node:24-alpine AS release
+FROM node:26-alpine AS release
 
 # Set working directory
 WORKDIR /app
@@ -30,7 +30,7 @@ COPY --from=builder /app/package.json ./package.json
 COPY --from=builder /app/pnpm-lock.yaml ./pnpm-lock.yaml
 
 # Install pnpm and production dependencies without running scripts
-RUN npm install -g corepack@latest && corepack enable && corepack prepare pnpm@12.4.2 --activate && pnpm install --prod --ignore-scripts
+RUN npm install -g corepack@latest && corepack enable && corepack prepare pnpm@12.26.0 --activate && pnpm install --prod --ignore-scripts
 
 # Create non-root user
 RUN addgroup -g 1001 -S nodejs && \

@@ -1,3 +1,15 @@
+## [6.0.6](https://github.com/truss44/mcp-crypto-price/compare/v6.0.5...v6.0.6) (2026-12-07)
+
+### Bug Fixes
+
+* **ci:** correct quoting in node-version for release workflow ([5137a5f](https://github.com/truss44/mcp-crypto-price/commit/5137a5f0f8259d5310aa530d480a7aed0da58cda))
+
+## [6.0.5](https://github.com/truss44/mcp-crypto-price/compare/v6.0.4...v6.0.5) (2026-12-07)
+
+### Bug Fixes
+
+* **build:** bump docker pnpm to 12.26.0 to match packageManager ([1538f96](https://github.com/truss44/mcp-crypto-price/commit/1538f96d054d7b4054f57caf32291636fc709447))
+
 ## [6.0.4](https://github.com/truss44/mcp-crypto-price/compare/v6.0.3...v6.0.4) (2026-11-24)
 
 ### Bug Fixes
