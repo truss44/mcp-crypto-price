@@ -1,3 +1,9 @@
+## [6.0.7](https://github.com/truss44/mcp-crypto-price/compare/v6.0.6...v6.0.7) (2026-12-08)
+
+### Bug Fixes
+
+* **deps:** patch vulnerable transitive dependencies ([#270](https://github.com/truss44/mcp-crypto-price/issues/270)) ([8a8817a](https://github.com/truss44/mcp-crypto-price/commit/8a8817af35c06eb6e1d6fd6b0886ec57e6495314))
+
 ## [6.0.6](https://github.com/truss44/mcp-crypto-price/compare/v6.0.5...v6.0.6) (2026-12-07)
 
 ### Bug Fixes
