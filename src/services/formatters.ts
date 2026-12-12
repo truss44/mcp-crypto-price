@@ -262,7 +262,7 @@ export function formatSearchResults(assets: CryptoAsset[]): string {
   const lines = assets.map((asset) => {
     const price = formatPrice(parseFloat(asset.priceUsd));
     const rankStr = asset.rank != null ? `#${asset.rank} ` : '';
-    return `${rankStr}${asset.name} (${asset.symbol}) — ID: ${asset.id} — $${price}`;
+    return `${rankStr}${asset.name} (${asset.symbol}) - ID: ${asset.id} - $${price}`;
   });
 
   return ['Search Results', '', ...lines].join('\n');

@@ -551,7 +551,7 @@ Summarize the technical outlook: is ${symbol.toUpperCase()} bullish or bearish? 
         query: z
           .string()
           .describe(
-            'Search query — name, symbol, or partial match (e.g. "bit", "defi", "layer")'
+            'Search query - name, symbol, or partial match (e.g. "bit", "defi", "layer")'
           ),
       },
     },

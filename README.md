@@ -191,7 +191,7 @@ Lists top cryptocurrency exchanges ranked by 24h volume:
 - Exchange name, rank, and 24h volume in USD
 - Number of trading pairs and market share percentage
 - Optional `exchangeId` parameter (e.g. `binance`) for single exchange details
-- Optional `limit` parameter (1–50, default 10)
+- Optional `limit` parameter (1-50, default 10)
 
 #### assets-top
 
@@ -199,13 +199,13 @@ Lists top cryptocurrencies ranked by market cap, including:
 - Current price in USD
 - 24-hour price change
 - Market cap and rank
-- Configurable result count (1–50, default 10)
+- Configurable result count (1-50, default 10)
 
 #### assets-search
 
 Searches for cryptocurrencies by name or symbol with fuzzy matching:
 - Returns matching assets with symbol, name, price, and rank
-- Configurable result count (1–50, default 10)
+- Configurable result count (1-50, default 10)
 - Example: search "bit" returns Bitcoin, Bitcoin Cash, BitTorrent, etc.
 
 #### assets-info
@@ -218,7 +218,7 @@ Returns detailed metadata for a single cryptocurrency:
 
 #### assets-compare
 
-Compares 2–5 cryptocurrencies side by side:
+Compares 2-5 cryptocurrencies side by side:
 - Price, 24h change, market cap, volume, and rank for each asset
 - Comma-separated symbols (e.g. `BTC,ETH,SOL`)
 - Highlights best performer by 24h change
@@ -246,14 +246,14 @@ Returns the latest technical indicators for any cryptocurrency:
 Retrieves OHLCV candlestick data for a cryptocurrency:
 - Open, high, low, close, and volume for each candle
 - Configurable interval (`5m`, `15m`, `30m`, `1h`, `2h`, `6h`, `12h`, `1d`)
-- Supports 1–30 days of historical candles
+- Supports 1-30 days of historical candles
 
 ## Resources
 
 The server exposes the following MCP resources:
 
-- **`info://server`** — Server name and version metadata
-- **`asset://{symbol}`** — Cryptocurrency asset information by symbol (e.g. `asset://BTC`), returned as JSON
+- **`info://server`** - Server name and version metadata
+- **`asset://{symbol}`** - Cryptocurrency asset information by symbol (e.g. `asset://BTC`), returned as JSON
 
 ## Prompts
 
@@ -263,7 +263,7 @@ The server exposes the following MCP prompts that clients can invoke:
 |--------|------|-------------|
 | `analyze-crypto` | `symbol` | Comprehensive analysis: price, market, historical trends |
 | `compare-cryptocurrencies` | `symbols` | Compare 2-5 cryptos side-by-side |
-| `market-overview` | — | Global market snapshot: metrics, top assets, top exchanges |
+| `market-overview` | - | Global market snapshot: metrics, top assets, top exchanges |
 | `crypto-conversion` | `symbol`, `amount?`, `currency?` | Convert crypto amount to fiat |
 | `exchange-analysis` | `symbol` | Exchange landscape analysis for a crypto |
 | `technical-analysis` | `symbol` | Full technical analysis: indicators, candles, trends |

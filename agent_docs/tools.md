@@ -22,8 +22,8 @@ Categories: `price-*`, `market-*`, `assets-*`, `analysis-*`. All tools declare `
 
 ## Resources
 
-- **`info://server`** — Server name and version metadata
-- **`asset://{symbol}`** — Asset info by symbol (e.g. `asset://BTC`), returned as JSON
+- **`info://server`** - Server name and version metadata
+- **`asset://{symbol}`** - Asset info by symbol (e.g. `asset://BTC`), returned as JSON
 
 ## Prompts
 
@@ -31,7 +31,7 @@ Categories: `price-*`, `market-*`, `assets-*`, `analysis-*`. All tools declare `
 |--------|------|-------------|
 | `analyze-crypto` | `symbol` | Comprehensive analysis: price, market, historical trends |
 | `compare-cryptocurrencies` | `symbols` | Compare 2-5 cryptos side-by-side |
-| `market-overview` | — | Global market snapshot: metrics, top assets, top exchanges |
+| `market-overview` | - | Global market snapshot: metrics, top assets, top exchanges |
 | `crypto-conversion` | `symbol`, `amount?`, `currency?` | Convert crypto amount to fiat |
 | `exchange-analysis` | `symbol` | Exchange landscape analysis for a crypto |
 | `technical-analysis` | `symbol` | Full technical analysis: indicators, candles, trends |

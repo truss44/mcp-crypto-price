@@ -14,7 +14,7 @@ git config --global commit.gpgsign true
 
 ## Tooling
 
-- **Prettier** — formatting (`pnpm format`). Config: `.prettierrc`. Ignores: `.prettierignore`.
-- **ESLint** — linting with `typescript-eslint` (`pnpm lint`). Config: `eslint.config.js`.
-- **commitlint** — enforces Conventional Commits. Config: `commitlint.config.js`.
-- **Husky** — git hooks (`.husky/`).
+- **Prettier** - formatting (`pnpm format`). Config: `.prettierrc`. Ignores: `.prettierignore`.
+- **ESLint** - linting with `typescript-eslint` (`pnpm lint`). Config: `eslint.config.js`.
+- **commitlint** - enforces Conventional Commits. Config: `commitlint.config.js`.
+- **Husky** - git hooks (`.husky/`).

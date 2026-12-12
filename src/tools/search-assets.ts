@@ -7,7 +7,7 @@ export const SearchAssetsSchema = z.object({
     .string()
     .min(1)
     .describe(
-      'Search query — cryptocurrency name, symbol, or partial match (e.g. "bit", "eth", "doge")'
+      'Search query - cryptocurrency name, symbol, or partial match (e.g. "bit", "eth", "doge")'
     ),
   limit: z
     .number()
