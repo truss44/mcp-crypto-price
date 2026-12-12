@@ -1,3 +1,9 @@
+## [6.0.8](https://github.com/truss44/mcp-crypto-price/compare/v6.0.7...v6.0.8) (2026-12-12)
+
+### Bug Fixes
+
+* **style:** remove em and en dashes across the codebase ([b900613](https://github.com/truss44/mcp-crypto-price/commit/b900613f85a635c9bd49ef4c5d74eadbef69716b))
+
 ## [6.0.7](https://github.com/truss44/mcp-crypto-price/compare/v6.0.6...v6.0.7) (2026-12-08)
 
 ### Bug Fixes
