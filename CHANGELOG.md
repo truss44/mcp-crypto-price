@@ -1,3 +1,9 @@
+## [6.0.9](https://github.com/truss44/mcp-crypto-price/compare/v6.0.8...v6.0.9) (2026-12-22)
+
+### Bug Fixes
+
+* **deps:** override semver to patched versions (GHSA-rfgr-cjwv-66j6) ([#275](https://github.com/truss44/mcp-crypto-price/issues/275)) ([ba21be3](https://github.com/truss44/mcp-crypto-price/commit/ba21be3d6ea97de5e328e531d8da1a62978f9ab5))
+
 ## [6.0.8](https://github.com/truss44/mcp-crypto-price/compare/v6.0.7...v6.0.8) (2026-12-12)
 
 ### Bug Fixes
