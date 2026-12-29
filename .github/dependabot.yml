@@ -26,6 +26,26 @@ updates:
       prefix: "deps"
       include: "scope"
 
+  # Docker base image updates (keeps the pinned Node image on the newest 26.x)
+  - package-ecosystem: "docker"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5
+    groups:
+      docker-updates:
+        patterns:
+          - "*"
+        update-types:
+          - "minor"
+          - "patch"
+    ignore:
+      - dependency-name: "node"
+        update-types: ["version-update:semver-major"]
+    commit-message:
+      prefix: "build"
+      include: "scope"
+
   # GitHub Actions workflow updates configuration
   - package-ecosystem: "github-actions"
     directory: "/"
